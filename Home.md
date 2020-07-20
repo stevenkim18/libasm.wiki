@@ -2,6 +2,9 @@
 cpu의 메모리, 변수라고 생각해도 됨.
 
 ## 레지스터의 종류
+### 자세한 레지스터 설명
+https://m.blog.naver.com/PostView.nhn?blogId=s2kiess&logNo=220228581865&proxyReferer=https:%2F%2Fwww.google.com%2F
+
 ### rax
 가장 많이 쓰이고 return 값이 저장 됨.
 ### rdx
